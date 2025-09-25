@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Form Survey Perokok</h1>
+            <div class="account">
+                <div class="account-email">
+                    <p>fikki98@gmail.com</p>
+                    <a href="">Ganti akun</a>
+                </div>
+                <img src="/assets/cloude.png" alt="cloude">
+            </div>
+        </div>
+        <form>
+            <div class="form-div">
+                <label for="name">Siapa Nama Anda?</label>
+                <div>
+                    <input type="text" placeholder="Your Answer" name="name" id="name">
+                </div>
+            </div>
+            <div class="form-div">
+                <label for="age">Berapa Umur Anda?</label>
+                <div>
+                    <input type="number" placeholder="Your Answer" name="age" id="age">
+                </div>
+            </div>
+            <div class="form-div">
+                <label for="man">Apa Jenis Kelamin Anda?</label>
+                <div>
+                    <input type="radio" id="man" name="gender" value="Laki-laki">
+                    <label for="man">Laki-laki</label>
+                    <input type="radio" id="woman" name="gender" value="Perempuan">
+                    <label for="woman">Perempuan</label>
+                </div>
+            </div>
+            <div class="form-div">
+                <label for="yes">apakah Anda Perokok?</label>
+                <div>
+                    <input type="radio" id="yes" name="perokok" value="Ya">
+                    <label for="yes">Ya</label>
+                    <input type="radio" id="no" name="perokok" value="Tidak">
+                    <label for="no">Tidak</label>
+                </div>
+            </div>
+            <div class="form-div">
+                <label for="gudang-garam">Jikaanda perokok, rokok apa yang pernah anda coba?</label>
+                <div>
+                    <input type="checkbox" id="gudang-garam" name="jenis-rokok" value="Gudang-garam-filter">
+                    <label for="gudang-garam">Gudang Garam Filter</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="lucky-strike" name="jenis-rokok" value="lucky-strike">
+                    <label for="lucky-strike">Lucky Strike</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="marlboro" name="jenis-rokok" value="Marlboro">
+                    <label for="marlboro">Marlboro</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="esse" name="jenis-rokok" value="Esse">
+                    <label for="esse">Esse</label>
+                </div>
+            </div>
+            <div class="send">
+                <div><button id="btn" type="submit">Kirim</button></div>
+                <div><button id="reset" type="reset">Kosongkan Formulir</button></div>
+            </div>
+        </form>
+    </div>
+    <script src="/index.js"></script>
+</body>
+</html>
